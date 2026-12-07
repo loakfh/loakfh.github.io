@@ -64,7 +64,7 @@
     "title": "About",
     "paragraphs": [
       "I'm in 11th grade. I started out as a cleaner at a hair salon, then worked as a barista in Turkey, and in 10th grade became a product manager at an EdTech startup.",
-      "I launched my first project in Turkey at 15: evening open-air film screenings. Since then I've launched five projects of my own and run more than 200 user interviews. Recently I captained a basketball team.",
+      "I launched my first project in Turkey at 15: evening open-air film screenings. Since then I've launched 7+ projects and run more than 200 user interviews. Recently I captained a basketball team.",
       "I lead teams from the inside: I understand almost every part of a startup, from customer discovery to code. Right now I'm looking for my niche."
     ],
     "facts": [
@@ -74,7 +74,7 @@
       },
       {
         "k": "Projects",
-        "v": "5 of my own launched"
+        "v": "7+ launched"
       },
       {
         "k": "Languages",
@@ -91,7 +91,7 @@
       },
       {
         "k": "AI",
-        "v": "My own AI agent, multi-agent pipelines"
+        "v": "AI agent orchestration, multi-agent pipelines"
       }
     ]
   },
@@ -105,13 +105,14 @@
         "name": "Trajectory",
         "tag": "My own project · EdTech",
         "task": "Connect a student, their parents, companies and universities through a “Digital DNA” — a living profile of interests, skills and strengths.",
-        "did": "The idea, customer discovery and all the engineering. I built the team and pitched the project at Startup Village 2026.",
+        "did": "The idea, team captaincy, customer discovery and all the engineering. I built the team and pitched the project at Startup Village 2026.",
         "result": "6 written cooperation agreements with schools, companies and a senator.",
         "links": [],
         "results": [
           "Special award at the All-Russian Entrepreneurship Olympiad",
           "6 written cooperation agreements: schools, companies, a senator",
-          "Pitch at Startup Village 2026"
+          "Pitch at Startup Village 2026",
+          "Reached the investment stage, then stopped the project because of school"
         ]
       },
       {
@@ -158,11 +159,11 @@
         "tag": "Moscow · agent pipeline",
         "task": "A small business needs a site that makes sense on a phone within one screen.",
         "did": "I built a multi-agent pipeline on Claude Code: audit → copy → build → critique. Deployed to GitHub Pages and Vercel.",
-        "result": "Three live demos — open them and check.",
+        "result": "Three live sites — open them and check.",
         "links": [
           "Demo: AI school",
           "Demo: learning centre",
-          "Demo: merch company"
+          "Site for barber Tamer"
         ]
       },
       {
@@ -248,9 +249,6 @@
     "role": "Products and websites with AI",
     "gate": "Gate",
     "qrAlt": "QR code linking to this site"
-  },
-  "footer": {
-    "text": "Draft: some of the text is placeholder."
   },
   "books": {
     "title": "Books",

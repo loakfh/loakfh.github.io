@@ -2437,11 +2437,21 @@ h3 {
 
 /* остальные на телефоне — на нижние углы, чтобы не закрывать текст; с 920px — на верхние */
 
+/* стикер сидит в правом нижнем углу карточки спорта; текст и плашки
+   уступают ему место справа, чтобы он ничего не закрывал */
+.sport {
+  --stk: clamp(84px, 24vw, 150px);
+}
+
+.sport-text .chips {
+  padding-right: calc(var(--stk) + 2px);
+}
+
 .st-statham {
-  --w: clamp(92px, 26vw, 150px);
+  --w: var(--stk);
   --r: -7deg;
   right: 4px;
-  bottom: -40px;
+  bottom: -46px;
 }
 
 .st-jojo {
@@ -2460,6 +2470,12 @@ h3 {
   .st-statham {
     right: -26px;
     bottom: -34px;
+  }
+  .sport-text {
+    padding-right: calc(var(--stk) - 12px);
+  }
+  .sport-text .chips {
+    padding-right: 0;
   }
   .st-jojo {
     top: -70px;

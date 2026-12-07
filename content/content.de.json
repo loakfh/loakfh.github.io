@@ -64,7 +64,7 @@
     "title": "Über mich",
     "paragraphs": [
       "Ich gehe in die 11. Klasse. Angefangen habe ich als Reinigungskraft in einem Friseursalon, dann war ich Barista in der Türkei, und in der 10. Klasse wurde ich Produktmanager in einem EdTech-Startup.",
-      "Mein erstes Projekt habe ich mit 15 in der Türkei gestartet: abendliche Open-Air-Kinovorführungen. Seitdem habe ich fünf eigene Projekte gestartet und über 200 Nutzerinterviews geführt. Zuletzt habe ich ein Basketballteam angeführt.",
+      "Mein erstes Projekt habe ich mit 15 in der Türkei gestartet: abendliche Open-Air-Kinovorführungen. Seitdem habe ich 7+ Projekte gestartet und über 200 Nutzerinterviews geführt. Zuletzt habe ich ein Basketballteam angeführt.",
       "Ich führe Teams von innen: Ich verstehe fast jeden Bereich eines Startups, von Kundeninterviews bis zum Code. Gerade suche ich meine Nische."
     ],
     "facts": [
@@ -74,7 +74,7 @@
       },
       {
         "k": "Projekte",
-        "v": "5 eigene gestartet"
+        "v": "7+ gestartet"
       },
       {
         "k": "Sprachen",
@@ -91,7 +91,7 @@
       },
       {
         "k": "KI",
-        "v": "Eigener KI-Agent, Multi-Agenten-Pipelines"
+        "v": "Orchestrierung von KI-Agenten, Multi-Agenten-Pipelines"
       }
     ]
   },
@@ -105,13 +105,14 @@
         "name": "Trajektorie",
         "tag": "Eigenes Projekt · EdTech",
         "task": "Schüler, Eltern, Unternehmen und Hochschulen über eine „Digitale DNA“ verbinden — ein lebendiges Profil aus Interessen, Fähigkeiten und Stärken.",
-        "did": "Idee, Kundeninterviews und die gesamte technische Entwicklung. Ich habe das Team aufgebaut und das Projekt bei Startup Village 2026 gepitcht.",
+        "did": "Idee, Kapitänsrolle, Kundeninterviews und die gesamte technische Entwicklung. Ich habe das Team aufgebaut und das Projekt bei Startup Village 2026 gepitcht.",
         "result": "6 schriftliche Kooperationsvereinbarungen mit Schulen, Unternehmen und einem Senator.",
         "links": [],
         "results": [
           "Sonderpreis bei der Allrussischen Olympiade für Unternehmertum",
           "6 schriftliche Kooperationsvereinbarungen: Schulen, Unternehmen, ein Senator",
-          "Pitch bei Startup Village 2026"
+          "Pitch bei Startup Village 2026",
+          "Bis zur Investitionsphase gekommen, dann das Projekt wegen der Schule gestoppt"
         ]
       },
       {
@@ -158,11 +159,11 @@
         "tag": "Moskau · Agenten-Pipeline",
         "task": "Ein kleines Unternehmen braucht eine Website, die auf dem Handy auf einem Bildschirm verständlich ist.",
         "did": "Ich habe eine Multi-Agenten-Pipeline auf Claude Code gebaut: Audit → Texte → Aufbau → Kritik. Deployment auf GitHub Pages und Vercel.",
-        "result": "Drei Live-Demos — öffnen und selbst prüfen.",
+        "result": "Drei Live-Websites — öffnen und selbst prüfen.",
         "links": [
           "Demo: KI-Schule",
           "Demo: Lernzentrum",
-          "Demo: Werbeartikelfirma"
+          "Website für Barbier Tamer"
         ]
       },
       {
@@ -248,9 +249,6 @@
     "role": "Produkte und Websites mit KI",
     "gate": "Gate",
     "qrAlt": "QR-Code mit Link zu dieser Website"
-  },
-  "footer": {
-    "text": "Entwurf: Ein Teil des Textes sind Platzhalter."
   },
   "books": {
     "title": "Bücher",

@@ -1,7 +1,7 @@
 ---
 import QRCode from 'qrcode';
 import Base from '../../layouts/Base.astro';
-import { LANGS, fmt, getContent, plain, shared, siteUrl, type LangCode } from '../../lib/i18n';
+import { LANGS, fmt, getContent, shared, siteUrl, type LangCode } from '../../lib/i18n';
 
 export function getStaticPaths() {
   return LANGS.map((l) => ({ params: { lang: l.code } }));
@@ -129,7 +129,6 @@ const [traj, teya, os, flab, sites, kino] = ['trajectory', 'teya', 'bakir-os', '
             <i class="pin p1"></i><i class="pin p2"></i><i class="pin p3"></i><i class="pin p4"></i>
             <p class="bib-top">
               <span class="status"><span class="dot" aria-hidden="true"></span>{c.hero.status}</span>
-              <span aria-hidden="true">MOW → VIE</span>
             </p>
             <h1 class="name">
               <span class="sr-only">{c.hero.name}</span>
@@ -410,7 +409,6 @@ const [traj, teya, os, flab, sites, kino] = ['trajectory', 'teya', 'bakir-os', '
 
   <footer class="wrap foot">
     <p>© {new Date().getFullYear()} {c.hero.name} · <span class="mono">@{person.telegram}</span></p>
-    <p class="muted">{plain(c.footer.text)}</p>
   </footer>
 
   <a class="fab" id="fab" href={tgUrl} rel="noopener">

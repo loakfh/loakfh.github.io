@@ -42,14 +42,14 @@ body{width:1200px;height:630px;padding:56px 70px;overflow:hidden;position:relati
 .keys i.on{background:#FF4F1F}
 .bib{position:relative;margin-top:44px;width:760px;padding:22px 30px 26px;background:#fff;border:3px solid #141414;border-radius:20px;box-shadow:10px 10px 0 #141414;transform:rotate(-1.5deg)}
 .bib b{position:absolute;width:18px;height:18px;border-radius:50%;border:4px solid #9a9a9a;background:#e6e6e6}
-.top{display:flex;justify-content:space-between;padding:0 26px;font:700 18px/1 ui-monospace,Menlo,monospace;color:#C2330A;letter-spacing:.08em}
+.top{display:flex;justify-content:flex-end;padding:0 26px;font:700 18px/1 ui-monospace,Menlo,monospace;color:#C2330A;letter-spacing:.08em}
 h1{margin-top:6px;text-align:center;font:900 ${lang === 'ja' ? 150 : 170}px/1 ${lang === 'tt' ? 'G' : 'U'},'Hiragino Sans',sans-serif;letter-spacing:-.055em}
 p{position:relative;margin-top:30px;font-size:40px;font-weight:800;max-width:760px}
 .h{position:absolute;right:70px;bottom:56px;padding:12px 18px;border:3px solid #141414;border-radius:14px;background:#FF4F1F;font:700 28px/1 ui-monospace,Menlo,monospace;box-shadow:5px 5px 0 #141414}
 </style><body><div class="kata">バキル</div><div class="stripes"></div>
 <div class="keys">${LANGS.map(([code, key]) => `<i class="${code === lang ? 'on' : ''}">${key}</i>`).join('')}</div>
 <div class="bib"><b style="top:12px;left:12px"></b><b style="top:12px;right:12px"></b><b style="bottom:12px;left:12px"></b><b style="bottom:12px;right:12px"></b>
-<div class="top"><span>MOW → VIE</span><span>${esc(c.ui.langLabel)}</span></div><h1>${esc(c.hero.name)}</h1></div>
+<div class="top"><span>${esc(c.ui.langLabel)}</span></div><h1>${esc(c.hero.name)}</h1></div>
 <p>${esc(c.hero.tagline)}</p><div class="h">@${shared.person.telegram}</div></body></html>`;
 
 const browser = await puppeteer.launch({ executablePath: CHROME, args: ['--allow-file-access-from-files'] });

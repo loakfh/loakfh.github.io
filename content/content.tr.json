@@ -64,7 +64,7 @@
     "title": "Hakkımda",
     "paragraphs": [
       "11. sınıftayım. İşe bir kuaförde temizlikçi olarak başladım, sonra Türkiye'de baristalık yaptım, 10. sınıfta ise bir EdTech girişiminde ürün yöneticisi oldum.",
-      "İlk projemi 15 yaşında Türkiye'de başlattım: akşamları açık hava film gösterimleri. O zamandan beri kendi beş projemi başlattım ve 200'den fazla kullanıcı görüşmesi yaptım. Yakın zamanda bir basketbol takımının kaptanlığını yaptım.",
+      "İlk projemi 15 yaşında Türkiye'de başlattım: akşamları açık hava film gösterimleri. O zamandan beri 7+ proje başlattım ve 200'den fazla kullanıcı görüşmesi yaptım. Yakın zamanda bir basketbol takımının kaptanlığını yaptım.",
       "Takımı içeriden yönetirim: müşteri görüşmesinden koda kadar bir girişimin neredeyse her alanını anlarım. Şu an kendi nişimi arıyorum."
     ],
     "facts": [
@@ -74,7 +74,7 @@
       },
       {
         "k": "Projeler",
-        "v": "5 kendi projem"
+        "v": "7+ proje başlattım"
       },
       {
         "k": "Diller",
@@ -91,7 +91,7 @@
       },
       {
         "k": "YZ",
-        "v": "Kendi YZ ajanım, çok ajanlı hatlar"
+        "v": "YZ ajanlarının orkestrasyonu, çok ajanlı hatlar"
       }
     ]
   },
@@ -105,13 +105,14 @@
         "name": "Trayektoriya",
         "tag": "Kendi projem · EdTech",
         "task": "Öğrenciyi, ebeveyni, şirketleri ve üniversiteleri “Dijital DNA” ile buluşturmak: ilgi alanlarının, becerilerin ve güçlü yönlerin canlı profili.",
-        "did": "Fikir, müşteri görüşmeleri ve tüm teknik geliştirme. Ekibi kurdum ve projeyi Startup Village 2026'da sundum.",
+        "did": "Fikir, kaptanlık, müşteri görüşmeleri ve tüm teknik geliştirme. Ekibi kurdum ve projeyi Startup Village 2026'da sundum.",
         "result": "Okullar, şirketler ve bir senatörle 6 yazılı iş birliği anlaşması.",
         "links": [],
         "results": [
           "Tüm Rusya Girişimcilik Olimpiyatı'nda özel ödül",
           "6 yazılı iş birliği anlaşması: okullar, şirketler, bir senatör",
-          "Startup Village 2026'da sunum"
+          "Startup Village 2026'da sunum",
+          "Yatırım aşamasına kadar geldik, ancak okul nedeniyle projeyi durdurduk"
         ]
       },
       {
@@ -158,11 +159,11 @@
         "tag": "Moskova · ajan hattı",
         "task": "Küçük işletmenin, telefonda tek ekranda anlaşılan bir siteye ihtiyacı var.",
         "did": "Claude Code üzerinde çok ajanlı bir hat kurdum: denetim → metinler → kurulum → eleştiri. Yayın: GitHub Pages ve Vercel.",
-        "result": "Üç canlı demo — açın ve kendiniz görün.",
+        "result": "Üç canlı site — açın ve kendiniz görün.",
         "links": [
           "Demo: YZ okulu",
           "Demo: eğitim merkezi",
-          "Demo: promosyon firması"
+          "Berber Tamer'in sitesi"
         ]
       },
       {
@@ -248,9 +249,6 @@
     "role": "Yapay zekâ ile ürünler ve siteler",
     "gate": "Kapı",
     "qrAlt": "Bu siteye bağlantı içeren QR kodu"
-  },
-  "footer": {
-    "text": "Taslak: metnin bir kısmı geçicidir."
   },
   "books": {
     "title": "Kitaplar",
